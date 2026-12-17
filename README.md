@@ -1,5 +1,9 @@
 # NephroShield
 
+[**Open the live demo ↗**](https://mohammedkashimji1.github.io/projects/nephro-shield/) · [All project demos](https://mohammedkashimji1.github.io/projects/)
+
+Compare precomputed model outputs for five fictional cases. This read-only demo accepts no patient data and is not intended for clinical use.
+
 Created by [Mohammed Kashimji](https://github.com/mohammedkashimji1)
 
 NephroShield is a Python research prototype for exploring renal function estimates and medication review using five built-in ward and ICU cases. Its ShiftPass module turns a case into an I-PASS handoff, multilingual handout or FHIR R4 bundle.
